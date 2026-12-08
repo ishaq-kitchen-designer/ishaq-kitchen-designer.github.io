@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ishaq2929-lgtm.github.io/sitemap.xml
+Sitemap: https://ishaq-kitchen-designer.github.io/sitemap.xml
